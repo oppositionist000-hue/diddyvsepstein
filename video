@@ -20,7 +20,7 @@
 </head>
 <body>
   <video controls autoplay>
-    <source src="PUT_YOUR_VIDEO_LINK_HERE" type="video/mp4">
+    <source src="diddyvsepstein.mp4" type="video/mp4">
   </video>
 </body>
 </html>
